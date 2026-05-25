@@ -1,6 +1,10 @@
 Projet PHYCITE Simulation d'écoulement atmosphérique et dispersion de polluant avec STAR6CCM+
+Disclamer : les résultats exposés ne sont pas à jour à cause d'une erreur dans la condition limite pour TKE.
+La simulation la plus récente corrige cette erreur : les résultats à jour sont stockésdans le repository /plots
+
 
 Leo GEORGES (leo.georges@eleves.ec-nantes.fr)
+Ariel MONTEIRO (ariel.monteiro@eleves.ec-nantes.fr)
 
 Livrables:
 ---- Produits ----
